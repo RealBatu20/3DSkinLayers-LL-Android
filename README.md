@@ -4,7 +4,11 @@
 
 3D Skin Layers adds depth to the outer layer of player skins in Minecraft Bedrock on Android. It turns the painted pixels on hats, jackets, sleeves, and pant legs into raised geometry while leaving the base skin texture intact. This native port adapts the voxel algorithm from [3d Skin Layers by tr7zw](https://github.com/tr7zw/3d-skin-layers) for [LeviLauncher Android](https://github.com/LiteLDev/LeviLauncher-Android).
 
-## What's new in v1.8.0
+## What's new in v1.8.1
+
+- Fixed the LeviMC Install button: the corrected catalog package has a root manifest and a new download URL, so the launcher can fetch it instead of reusing the cached v1.8.0 archive. The native library is unchanged.
+
+## From v1.8.0
 
 - Added support for **Minecraft Bedrock 1.26.71.1** with **LeviLauncher Android 1.7.8**.
 - Actions & Stuff Face Expressions support and all existing 3D skin layer features are retained.
@@ -32,18 +36,18 @@ See the **Gallery** tab on [LeviMC Resources](https://levimc.org/mods/github.com
 
 ## System Requirements
 
-| Requirement | v1.8.0 |
+| Requirement | v1.8.1 |
 | --- | --- |
 | Platform | Android, 64-bit ARM (`arm64-v8a`) |
 | Launcher | LeviLauncher Android 1.7.8 with Preloader |
 | Minecraft Bedrock targets | 1.26.71.1 and 1.26.70.3 |
 
-The v1.8.0 package targets the 1.26.7x series in the launcher, but native support is checked against specific game builds. Unrecognized builds keep vanilla rendering. For Minecraft 1.26.66.1, use the [v1.7.0 release](https://github.com/RealBatu20/3DSkinLayers-LL-Android/releases/tag/v1.7.0).
+This release targets the 1.26.7x series in the launcher, but native support is checked against specific game builds. Unrecognized builds keep vanilla rendering. For Minecraft 1.26.66.1, use the [v1.7.0 release](https://github.com/RealBatu20/3DSkinLayers-LL-Android/releases/tag/v1.7.0).
 
 ## Installation
 
 1. Install [LeviLauncher Android](https://github.com/LiteLDev/LeviLauncher-Android/releases).
-2. For manual installation, download [`3DSkinLayers_1.8.0.levipack`](https://github.com/RealBatu20/3DSkinLayers-LL-Android/releases/download/v1.8.0/3DSkinLayers_1.8.0.levipack) and import it in the launcher’s mod manager. The [release page](https://github.com/RealBatu20/3DSkinLayers-LL-Android/releases/tag/v1.8.0) also provides the `.mcmod` package for LeviMC Resources.
+2. For manual installation, download [`3DSkinLayers_1.8.0.levipack`](https://github.com/RealBatu20/3DSkinLayers-LL-Android/releases/download/v1.8.0/3DSkinLayers_1.8.0.levipack) and import it in the launcher’s mod manager. The [v1.8.1 release](https://github.com/RealBatu20/3DSkinLayers-LL-Android/releases/tag/v1.8.1) provides the `.mcmod` package for LeviMC Resources.
 3. Enable **3D Skin Layers**, then launch a supported Minecraft version through LeviLauncher.
 
 ## Configuration
